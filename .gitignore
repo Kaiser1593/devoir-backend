@@ -5,3 +5,8 @@ venv/
 db.sqlite3
 .idea/
 .vscode/
+
+# secrets
+.env
+.env.*
+!.env.example
